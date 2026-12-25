@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>سيرة — قصص النبي ﷺ وأصحابه</title>
+<meta name="description" content="تطبيق عربي لقصص النبي محمد ﷺ وقصص أصحابه، برسوم توضيحية للمواقف والأماكن.">
+<meta name="theme-color" content="#0d3b32">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="سيرة">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="preload" href="fonts/amiri-400.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/tajawal-400-ar.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="appbar">
+  <div class="bar">
+    <a class="brand" href="#/" aria-label="الصفحة الرئيسية">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M20 4.5c5.4 3.6 8.6 9.2 8.6 15.2 0 5.4-2.7 10.2-6.1 13.3h-5c-3.4-3.1-6.1-7.9-6.1-13.3C11.4 13.7 14.6 8.1 20 4.5z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M25.6 15.2a5.6 5.6 0 1 0 0 7.4 6.9 6.9 0 1 1 0-7.4z" fill="currentColor"/>
+        <circle cx="20" cy="34.6" r="1.4" fill="currentColor"/>
+      </svg>
+      <span>سيرة</span>
+    </a>
+    <button class="ghost-btn" id="installBtn" type="button" hidden>تثبيت التطبيق</button>
+  </div>
+</header>
+
+<main class="shell" id="app" tabindex="-1"></main>
+
+<div class="sheet" id="installSheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <h2 id="sheetTitle">أضف «سيرة» إلى شاشتك</h2>
+    <p id="sheetBody">على الآيفون: افتح التطبيق في سفاري، اضغط زر المشاركة <span aria-hidden="true">􀈂</span>، ثم «إضافة إلى الشاشة الرئيسية».</p>
+    <button class="primary-btn" type="button" id="sheetClose">تمام</button>
+  </div>
+</div>
+
+<noscript><p class="shell">هذا التطبيق يحتاج تشغيل JavaScript.</p></noscript>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
